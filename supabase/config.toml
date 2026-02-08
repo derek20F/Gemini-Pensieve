@@ -1,0 +1,43 @@
+project_id = "tvgfcjvnnmtxccywmepa"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.memory-extract]
+verify_jwt = false
+
+[functions.generate-pet-avatar]
+verify_jwt = false
+
+[functions.chat-v2]
+verify_jwt = false
+
+[functions.memory-extract-v2]
+verify_jwt = false
+
+[functions.query-memories-v2]
+verify_jwt = false
+
+[functions.generate-summary]
+verify_jwt = false
+
+[functions.consolidate-memories]
+verify_jwt = false
+
+[functions.promote-session-memories]
+verify_jwt = false
+
+[functions.delete-memory]
+verify_jwt = false
+
+[functions.sync-interests]
+verify_jwt = false
+
+[functions.migrate-embeddings]
+verify_jwt = false
+
+[functions.query-memories]
+verify_jwt = false
+
+[functions.create-live-token]
+verify_jwt = false
